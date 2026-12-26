@@ -1,0 +1,23 @@
+# Crypto Plus - Telegram Bot with Mini App Support
+# Python 3.13+ required
+# Verified working set (only packages actually imported by main.py)
+
+# Core Telegram Bot
+python-telegram-bot==22.8
+
+# Web Framework
+fastapi==0.125.0
+uvicorn[standard]==0.58.0
+websockets==17.4
+
+# HTTP Client (python-telegram-bot 22.x requires httpx>=0.27)
+httpx==0.28.1
+
+# Environment Variables
+python-dotenv==1.2.4
+
+# Notes:
+# - python-telegram-bot 22.x resolves pydantic 1.10.x with fastapi 0.125.x
+# - Binance market data is fetched over plain HTTPS (no python-binance needed)
+# - SQLite is built-in, no extra package needed
+# - OpenRouter uses standard HTTP via httpx, no extra package needed

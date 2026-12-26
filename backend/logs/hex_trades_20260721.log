@@ -1,0 +1,22 @@
+2026-07-21 08:34:56,926 - apscheduler.scheduler - INFO - Scheduler started
+2026-07-21 09:03:49,919 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2026-07-21 09:05:45,090 - HEX_TRADES - CRITICAL - Fatal error: name 'report_handler' is not defined
+Traceback (most recent call last):
+  File "E:\HExTrade\HExTrade\main.py", line 2001, in main_async
+    await asyncio.gather(
+    ...<2 lines>...
+    )
+  File "E:\HExTrade\HExTrade\main.py", line 1957, in run_telegram_bot
+    app.add_handler(CommandHandler("report", report_handler))
+                                             ^^^^^^^^^^^^^^
+NameError: name 'report_handler' is not defined. Did you mean: 'start_handler'?
+2026-07-21 09:07:03,956 - HEX_TRADES - CRITICAL - Fatal error: name 'report_handler' is not defined
+Traceback (most recent call last):
+  File "E:\HExTrade\HExTrade\main.py", line 2001, in main_async
+    await asyncio.gather(
+    ...<2 lines>...
+    )
+  File "E:\HExTrade\HExTrade\main.py", line 1957, in run_telegram_bot
+    app.add_handler(CommandHandler("report", report_handler))
+                                             ^^^^^^^^^^^^^^
+NameError: name 'report_handler' is not defined. Did you mean: 'start_handler'?
